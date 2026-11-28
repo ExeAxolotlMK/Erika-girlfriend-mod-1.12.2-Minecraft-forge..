@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "erikamod",
+    "name": "Erika AI Companion",
+    "description": "Kendi kararlarini verebilen, duygularini ifade eden ve gunluk tutan yapay zeka yoldasi Erika.",
+    "version": "1.1.0",
+    "mcversion": "1.12.2",
+    "useDependencyInformation": true
+  }
+]
